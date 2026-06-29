@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane 
+xmlns:fx="http://javafx.com/fxml"
+fx:controller="com.smartbusiness.dashboard.javafx.controller.ReportsViewController">
+
+
+<center>
+
+
+<VBox spacing="15"
+alignment="CENTER">
+
+
+<Label text="Reports Module"
+style="-fx-font-size:25px"/>
+
+
+<Button text="Employee Reports"
+onAction="#employee"/>
+
+
+<Button text="Sales Reports"
+onAction="#sales"/>
+
+
+<Button text="Inventory Reports"
+onAction="#inventory"/>
+
+
+<Button text="Customer Reports"
+onAction="#customer"/>
+
+
+
+<Button text="Export PDF"
+onAction="#exportPDF"/>
+
+
+<Button text="Export Excel"
+onAction="#exportExcel"/>
+
+
+
+<TextArea fx:id="reportArea"
+prefWidth="600"
+prefHeight="300"/>
+
+
+
+</VBox>
+
+
+</center>
+
+
+</BorderPane>

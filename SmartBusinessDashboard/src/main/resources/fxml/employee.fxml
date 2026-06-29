@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+fx:controller="com.smartbusiness.dashboard.javafx.controller.EmployeeViewController"
+style="-fx-background-color:#f4f4f4;">
+
+
+<top>
+
+<Label text="EMPLOYEE DASHBOARD"
+style="
+-fx-font-size:28px;
+-fx-font-weight:bold;
+"
+BorderPane.alignment="CENTER"/>
+
+</top>
+
+
+
+<center>
+
+
+<GridPane
+
+hgap="60"
+vgap="50"
+alignment="CENTER">
+
+
+<!-- TOTAL -->
+
+<VBox spacing="15"
+alignment="CENTER"
+style="
+-fx-background-color:white;
+-fx-padding:30;
+-fx-background-radius:15;
+"
+GridPane.rowIndex="0"
+GridPane.columnIndex="0">
+
+
+<Label text="Total Employees"
+style="-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+<Label fx:id="totalEmployees"
+style="-fx-font-size:25px;"/>
+
+
+</VBox>
+
+
+
+
+<!-- ACTIVE -->
+
+
+<VBox spacing="15"
+alignment="CENTER"
+style="
+-fx-background-color:white;
+-fx-padding:30;
+-fx-background-radius:15;
+"
+GridPane.rowIndex="0"
+GridPane.columnIndex="1">
+
+
+<Label text="Active Employees"
+style="-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+
+<Label fx:id="activeEmployees"
+style="-fx-font-size:25px;"/>
+
+
+</VBox>
+
+
+
+
+
+<!-- DEPARTMENT -->
+
+
+<VBox spacing="15"
+alignment="CENTER"
+style="
+-fx-background-color:white;
+-fx-padding:30;
+-fx-background-radius:15;
+"
+GridPane.rowIndex="1"
+GridPane.columnIndex="0">
+
+
+<Label text="Department Distribution"
+style="-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+
+<Label fx:id="departmentChart"
+style="-fx-font-size:16px;"/>
+
+
+</VBox>
+
+
+
+
+
+
+<!-- NEW JOINERS -->
+
+
+<VBox spacing="15"
+alignment="CENTER"
+style="
+-fx-background-color:white;
+-fx-padding:30;
+-fx-background-radius:15;
+"
+GridPane.rowIndex="1"
+GridPane.columnIndex="1">
+
+
+<Label text="New Joiners"
+style="-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+
+<Label fx:id="newJoiners"
+style="-fx-font-size:16px;"/>
+
+
+</VBox>
+
+
+
+
+
+
+
+<!-- PERFORMANCE -->
+
+
+<VBox spacing="15"
+alignment="CENTER"
+style="
+-fx-background-color:white;
+-fx-padding:30;
+-fx-background-radius:15;
+"
+GridPane.rowIndex="2"
+GridPane.columnIndex="0">
+
+
+<Label text="Performance Summary"
+style="-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+
+<Label fx:id="performance"
+style="-fx-font-size:20px;"/>
+
+
+</VBox>
+
+
+
+</GridPane>
+
+
+
+</center>
+
+
+</BorderPane>

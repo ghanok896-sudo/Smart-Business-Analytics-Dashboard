@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.smartbusiness.dashboard.javafx.controller.FinancialDashboardController">
+
+
+<center>
+
+
+<VBox spacing="20"
+      alignment="CENTER">
+
+
+<Label text="Financial Dashboard"
+       style="-fx-font-size:25px;"/>
+
+
+
+<HBox spacing="30"
+      alignment="CENTER">
+
+
+
+<VBox spacing="10"
+      style="-fx-border-color:black;"
+      alignment="CENTER">
+
+<Label text="Revenue"/>
+
+<Label fx:id="revenueLabel"
+       text="0"
+       style="-fx-font-size:20px;"/>
+
+</VBox>
+
+
+
+
+<VBox spacing="10"
+      style="-fx-border-color:black;"
+      alignment="CENTER">
+
+<Label text="Expense"/>
+
+<Label fx:id="expenseLabel"
+       text="0"
+       style="-fx-font-size:20px;"/>
+
+</VBox>
+
+
+
+
+<VBox spacing="10"
+      style="-fx-border-color:black;"
+      alignment="CENTER">
+
+
+<Label text="Profit"/>
+
+<Label fx:id="profitLabel"
+       text="0"
+       style="-fx-font-size:20px;"/>
+
+
+</VBox>
+
+
+
+</HBox>
+
+
+
+
+
+<Label text="Monthly Financial Report"
+       style="-fx-font-size:18px;"/>
+
+
+
+
+
+<BarChart fx:id="monthlyChart"
+          prefWidth="600"
+          prefHeight="350">
+
+
+<xAxis>
+
+<CategoryAxis/>
+
+</xAxis>
+
+
+<yAxis>
+
+<NumberAxis/>
+
+</yAxis>
+
+
+
+</BarChart>
+
+
+
+
+</VBox>
+
+
+</center>
+
+
+</BorderPane>
